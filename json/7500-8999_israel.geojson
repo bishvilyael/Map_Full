@@ -11,6 +11,474 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#8066",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שוש יונאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חרבת חממה,\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 29-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2894\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3822368888056234/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3822368888056234/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ykOh_blpPZZJKu7NthmEY19-exs0Hq7F\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.39155,
+                                                              33.01078,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8066",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שוש יונאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל תבור\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3355\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3862836394009483\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3862836394009483\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1PItXvpP42YlwfL5pcdLkSTxSvoywuyX9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.43971,
+                                                              32.65419,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8082",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ענת פרנדזל רודד\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מעגן מיכאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5791\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4115537155406071/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4115537155406071/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1RP6gdkF9XgldwqM5_1Qfw41SllQ79G17\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.90749,
+                                                              32.5582,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2051\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3761083094184814/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3761083094184814/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Mj8_w2hh18tsxYAHA8FVFCwT92LkJ6jo\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.34163,
+                                                              32.77018,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2072\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3762417577384699\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3762417577384699\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1G_iKFRgL11mYwvBDXG7LDbbbBk17KiT2\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.33088,
+                                                              32.76899,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e  מצפה 77 ונחל ציפורי.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2112\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3766007260359064\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3766007260359064\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1FJMPd9i_xeT1-T0Nomeo3K_f1zPUfJNY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.2212,
+                                                              32.74775,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2192\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3770985643194559\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3770985643194559\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1v8QYaBFIPXw3xo-rKVpFh1CrFnYxpVP6\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.21535,
+                                                              32.75582,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2529\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3791156167844173\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3791156167844173\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13iSxeXODQ0M-7QSLj66dkReY3xvdww5E\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.21587,
+                                                              32.75478,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עין אום חמיד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2538\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3792542987705491\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3792542987705491\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XzX0qukcJSsPncd8NuJfXXsybuKNfIGj\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.20523,
+                                                              32.76646,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2570\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3796877727272017\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3796877727272017\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1il6vR5OZ-vCRXb_xEjWIF2gCT8uYqgIs\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.33088,
+                                                              32.76899,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גנוסר\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 05-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2620\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3801093076850482/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3801093076850482/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17UHGSGH0Q_8hxwUiRXUdZIkUFDx-n3kP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.52504,
+                                                              32.84478,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער ארכיאולוגי כברי.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2698\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3807787862847670\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3807787862847670\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VWx-hsjotSiULfTaoUlt9yKsNGnOw_jP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.15399,
+                                                              33.0143,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל ציפורי\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 15-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2738\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3810283655931424/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3810283655931424/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1v_wJD0fUSs90aJt06XpKAmvPka45MCh3\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.19302,
+                                                              32.75041,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מדינת אכזיב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2799\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3814879095471880/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3814879095471880/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1xqDnDFEOLIU6wMI5EopN_vYhuE9XxgzS\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.10227,
+                                                              33.04946,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3029\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3834211763538613\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3834211763538613\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UrkZMucQIKRftZxBSa6sjYQRLij1NTJu\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.21866,
+                                                              32.75384,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל שמשית\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3107\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3840217859604670\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3840217859604670\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1-DqUSGkQFkUmJ5-uQerQFEbLh0058CJ3\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.24289,
+                                                              32.74608,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e  אלון הגליל- הרדוף,\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3152\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3843825092577280\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3843825092577280\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1GIdB_aoRuLVvkWuR-tqW8oaii9KMq5FD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.198,
+                                                              32.76169,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 29-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3200\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3847597018866754\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3847597018866754\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1YmtuCsZuHxxqNIHFyz9Tm3WBixATJ7EH\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.22076,
+                                                              32.7547,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל שופט\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 03-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3237\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3851232891836500\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3851232891836500\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gq2EJmcAqJXUvS-4o1tImEXdXbBKBOaC\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.10534,
+                                                              32.6284,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3278\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3854313951528394\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3854313951528394\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yiHVCudlzQC5DLt-G71q5o0XPfFan8M9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.21716,
+                                                              32.75478,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3427\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3869064133386709\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3869064133386709\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1kqzXaUndw7hJiEFK6xU5Uob9e69okpep\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.31899,
+                                                              32.76917,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3622\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3883600791933043/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3883600791933043/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1zLOUBddK116boEiRSCkOa3kNBBtmB-pB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.21943,
+                                                              32.75319,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עין יבקע\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3683\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3888179554808500/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3888179554808500/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1cV-3QCNtxTF9UUDysNVSyXxJMC5hz6aX\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.17464,
+                                                              32.7586,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3794\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3896809333945522/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3896809333945522/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Y2JkgcLWD6gUurBwqK7y_lM8EH4z67CE\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.22192,
+                                                              32.7529,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3980\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3921938694765919/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3921938694765919/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1J2KfjAppeA_6GaCdZUZTqKni-B65ve_u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.22119,
+                                                              32.75434,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8164",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הסטונדטים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-06-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4633\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3993607464265708/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3993607464265708/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Xi-HPxxtl20fCN4CxPfunFNPhGEMBEgq\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.95452,
+                                                              32.78597,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#7567",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אדווה רסל\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מירוץ ירושלים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4162\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3948081098818345/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3948081098818345/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1bYG9GPsdCI7hyv9THybaI3qgA83rL1nz\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -418,6 +886,24 @@
                                           "coordinates":  [
                                                               34.77953,
                                                               32.09024,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#7962",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אופיק שילה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נתב\u0026quot;ג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5859\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4123118847981235/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4123118847981235/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1p-tXvycWDnmW2KzXcgMiiYJQkd2m6svP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.87202,
+                                                              32.00044,
                                                               0.0
                                                           ]
                                       }
@@ -893,6 +1379,78 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#8003",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אדווה שמאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אגם מונפורט\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5809\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4117763305183456/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4117763305183456/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1EFgQZY6fb_UDQ07g_G5zyOvIXfofqZVX\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.28981,
+                                                              33.00709,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8003",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אדווה שמאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל דוד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5850\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4122483094711477/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4122483094711477/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1HBbL8NF55G-8Nd1PG_hh4MSL5nTy-Ozn\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.3851,
+                                                              31.47278,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8003",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אדווה שמאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מבצר יחיעם\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5943\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4134729683486818/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4134729683486818/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1YMnIsOcj-A2mX8dV6dp22qbVyj78aVMq\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.22149,
+                                                              32.9948,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8004",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e עמית שמאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מבצר יחיעם\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 724\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4134729683486818/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4134729683486818/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1YMnIsOcj-A2mX8dV6dp22qbVyj78aVMq\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.22149,
+                                                              32.99507,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#8022",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סיגלית ניסים\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער חרובית\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 28-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4003\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3928640894095699\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3928640894095699\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1npJ3xKcrOK43CBiROwy4qNp5O2kKPl9X\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -1199,6 +1757,42 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#8022",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סיגלית ניסים\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ביצרון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5768\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4113522028940917/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4113522028940917/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1elvIBGlu8CBvK0AfX4aEIWpqwazPNlZE\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.71055,
+                                                              31.80648,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8022",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סיגלית ניסים\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער חרבות ברזל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5858\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4123002194659567/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4123002194659567/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ERmvbYJH9L5yzAKpMW_efEaxpHU6XIvx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.47326,
+                                                              31.40946,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#8047",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e איילת שופטי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר טורעאן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-05-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4401\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3967777730182015/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3967777730182015/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1pmjaXq95ZY1LZawr4DbhyuI6c06VZIfU\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -1282,456 +1876,6 @@
                                           "coordinates":  [
                                                               35.3116,
                                                               31.48656,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8066",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שוש יונאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חרבת חממה,\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 29-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2894\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3822368888056234/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3822368888056234/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ykOh_blpPZZJKu7NthmEY19-exs0Hq7F\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.39155,
-                                                              33.01078,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8066",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שוש יונאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל תבור\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3355\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3862836394009483\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3862836394009483\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1PItXvpP42YlwfL5pcdLkSTxSvoywuyX9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.43971,
-                                                              32.65419,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2051\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3761083094184814/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3761083094184814/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Mj8_w2hh18tsxYAHA8FVFCwT92LkJ6jo\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.34163,
-                                                              32.77018,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2072\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3762417577384699\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3762417577384699\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1G_iKFRgL11mYwvBDXG7LDbbbBk17KiT2\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.33088,
-                                                              32.76899,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e  מצפה 77 ונחל ציפורי.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2112\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3766007260359064\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3766007260359064\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1FJMPd9i_xeT1-T0Nomeo3K_f1zPUfJNY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.2212,
-                                                              32.74775,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2192\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3770985643194559\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3770985643194559\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1v8QYaBFIPXw3xo-rKVpFh1CrFnYxpVP6\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.21535,
-                                                              32.75582,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2529\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3791156167844173\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3791156167844173\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13iSxeXODQ0M-7QSLj66dkReY3xvdww5E\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.21587,
-                                                              32.75478,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עין אום חמיד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2538\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3792542987705491\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3792542987705491\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XzX0qukcJSsPncd8NuJfXXsybuKNfIGj\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.20523,
-                                                              32.76646,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2570\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3796877727272017\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3796877727272017\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1il6vR5OZ-vCRXb_xEjWIF2gCT8uYqgIs\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.33088,
-                                                              32.76899,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גנוסר\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 05-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2620\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3801093076850482/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3801093076850482/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17UHGSGH0Q_8hxwUiRXUdZIkUFDx-n3kP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.52504,
-                                                              32.84478,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער ארכיאולוגי כברי.\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2698\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3807787862847670\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3807787862847670\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VWx-hsjotSiULfTaoUlt9yKsNGnOw_jP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.15399,
-                                                              33.0143,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל ציפורי\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 15-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2738\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3810283655931424/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3810283655931424/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1v_wJD0fUSs90aJt06XpKAmvPka45MCh3\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.19302,
-                                                              32.75041,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מדינת אכזיב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2799\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3814879095471880/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3814879095471880/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1xqDnDFEOLIU6wMI5EopN_vYhuE9XxgzS\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.10227,
-                                                              33.04946,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3029\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3834211763538613\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3834211763538613\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UrkZMucQIKRftZxBSa6sjYQRLij1NTJu\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.21866,
-                                                              32.75384,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל שמשית\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3107\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3840217859604670\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3840217859604670\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1-DqUSGkQFkUmJ5-uQerQFEbLh0058CJ3\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.24289,
-                                                              32.74608,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e  אלון הגליל- הרדוף,\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3152\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3843825092577280\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3843825092577280\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1GIdB_aoRuLVvkWuR-tqW8oaii9KMq5FD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.198,
-                                                              32.76169,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 29-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3200\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3847597018866754\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3847597018866754\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1YmtuCsZuHxxqNIHFyz9Tm3WBixATJ7EH\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.22076,
-                                                              32.7547,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל שופט\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 03-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3237\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3851232891836500\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3851232891836500\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gq2EJmcAqJXUvS-4o1tImEXdXbBKBOaC\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.10534,
-                                                              32.6284,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3278\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3854313951528394\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3854313951528394\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yiHVCudlzQC5DLt-G71q5o0XPfFan8M9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.21716,
-                                                              32.75478,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל יפתחאל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3427\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3869064133386709\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3869064133386709\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1kqzXaUndw7hJiEFK6xU5Uob9e69okpep\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.31899,
-                                                              32.76917,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3622\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3883600791933043/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3883600791933043/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1zLOUBddK116boEiRSCkOa3kNBBtmB-pB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.21943,
-                                                              32.75319,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עין יבקע\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3683\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3888179554808500/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3888179554808500/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1cV-3QCNtxTF9UUDysNVSyXxJMC5hz6aX\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.17464,
-                                                              32.7586,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3794\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3896809333945522/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3896809333945522/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Y2JkgcLWD6gUurBwqK7y_lM8EH4z67CE\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.22192,
-                                                              32.7529,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אלון הגליל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3980\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3921938694765919/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3921938694765919/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1J2KfjAppeA_6GaCdZUZTqKni-B65ve_u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.22119,
-                                                              32.75434,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#8164",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דליה גרוסמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הסטונדטים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-06-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4633\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3993607464265708/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3993607464265708/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Xi-HPxxtl20fCN4CxPfunFNPhGEMBEgq\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.95452,
-                                                              32.78597,
                                                               0.0
                                                           ]
                                       }
@@ -2398,6 +2542,42 @@
                                           "coordinates":  [
                                                               35.22877,
                                                               31.77879,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8455",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רוית סאמי פנחס\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל אוג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5801\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4116386361987817/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4116386361987817/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=11_hXprOuEFnnUN2I8045jcTXXIJetrgE\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.37882,
+                                                              31.78095,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#8455",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רוית סאמי פנחס\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e צובה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5816\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4118443575115429/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4118443575115429/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Q4ovNxf8PDmhIBpL2q_XrMEzGgv11hqS\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.11245,
+                                                              31.77982,
                                                               0.0
                                                           ]
                                       }
