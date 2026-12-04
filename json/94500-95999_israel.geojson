@@ -1,0 +1,48 @@
+﻿{
+    "type":  "FeatureCollection",
+    "name":  "94500-95999",
+    "crs":  {
+                "type":  "name",
+                "properties":  {
+                                   "name":  "urn:ogc:def:crs:OGC:1.3:CRS84"
+                               }
+            },
+    "features":  [
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#95541",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גד מרון\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער הסוללים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3763\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3894329224193533/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3894329224193533/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1HZQdhylymgWOtX15mE7P_48eTe9qT9d4\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.23304,
+                                                              32.74703,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#95541",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גד מרון\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e תל פול\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3817\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3897136653912790/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3897136653912790/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ENA-FwmHWaMjB3CYZOVyP9rPv7HGMoc5\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.42692,
+                                                              32.58446,
+                                                              0.0
+                                                          ]
+                                      }
+                     }
+                 ]
+}

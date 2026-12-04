@@ -2545,6 +2545,42 @@
                                                               0.0
                                                           ]
                                       }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#-284",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e הדר ספיר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר הדרקון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6022\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4146712202288566/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4146712202288566/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=139ycXlKpKvI9xH65m8HjLcfKTMJnz-vu\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              105.93645,
+                                                              20.2299,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#-285",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אפרת פרידמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Baveno\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6064\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4152077051752081/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4152077051752081/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1DUdb7T_uxxfF51V6zAlfNPWZwZqqxYIf\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              8.50258,
+                                                              45.91174,
+                                                              0.0
+                                                          ]
+                                      }
                      }
                  ]
 }

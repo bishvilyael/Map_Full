@@ -587,6 +587,24 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#9652",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e עתליה רוול\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e פון היל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 25-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6177\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4170584446568008/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4170584446568008/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1zq33lsOgeCLooReRI0oBawhVaf50zViG\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              83.68946,
+                                                              28.4004,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#9735",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דייגו אנגלברט\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הרי הלורנשיאן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-07-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5020\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4034819743477813/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4034819743477813/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1i1Hcp-BAXctl1QRzVypWell8191fP2va\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -922,6 +940,438 @@
                                           "coordinates":  [
                                                               -135.43969,
                                                               58.10778,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10004",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שרון רנן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הדולומיטים הברנטיים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-07-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5067\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4038799023079885/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4038799023079885/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ocUYhgn60brPGldtOnFGBHdFTosi2Iq9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              10.88218,
+                                                              46.17765,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10004",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שרון רנן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גרנד טור מונויזו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-08-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5139\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4046933702266417/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4046933702266417/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17792xqzvbBCM3r-nSa7sBwr3wQAg-Jku\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              7.08834,
+                                                              44.67028,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10102",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יעל דוד-ברי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מוזיאון לאמנות\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-08-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5284\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4062912714001849/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4062912714001849/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1POk5m1Xgp1pD-z5IpFCmj5Vquh00qGOj\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              7.08996,
+                                                              50.72873,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10102",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יעל דוד-ברי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קלן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-08-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5292\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4064666813826439/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4064666813826439/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=14k48VAySn8-WWtXJTnf_iJttDGbQ8RN_\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              6.9728,
+                                                              50.93666,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10188",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נעמה שדה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מונטה ביאנקו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5868\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4123806627912457/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4123806627912457/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1DkFjdGP8L-ZZvff0D-BxahzCtQcXPfaS\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              6.86523,
+                                                              45.83249,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10196",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מנסאלו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 02-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 699\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4107635586196228/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4107635586196228/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=10SgJk9rBgKqpw0rX23ueSuXkXQSFBGzV\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              84.55953,
+                                                              28.55031,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10197",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יפעת חיים בצ\u0027ינסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מנסאלו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 02-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5694\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4107635586196228/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4107635586196228/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=10SgJk9rBgKqpw0rX23ueSuXkXQSFBGzV\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              84.55953,
+                                                              28.55004,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10200",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ענבל דרור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Machico\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 671\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4101802266779560/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4101802266779560/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VnbRaf0AE0VHPHLohnc604oAUjEIjnYZ\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -16.7829,
+                                                              32.74118,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10200",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ענבל דרור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Final\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 691\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4102988549994265/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4102988549994265/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1e8IP5Rf0ZbYi2tQcO65ReOizTm1HrRYL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -17.14081,
+                                                              32.80966,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10200",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ענבל דרור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Funchal\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 28-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 679\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4103836369909483/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4103836369909483/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1tNoAO_M0CKlvIfovnN6r2tKULarNKY-V\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -16.91295,
+                                                              32.64719,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10201",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נוי נבות\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e פונטה דה סאו לורנצו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5561\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4099653576994429/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4099653576994429/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=16rqPpx_R-aMG5ov-r9Xx-CLCsfMhtBVs\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -16.70205,
+                                                              32.74376,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10201",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נוי נבות\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Machico\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5596\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4101802266779560/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4101802266779560/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VnbRaf0AE0VHPHLohnc604oAUjEIjnYZ\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -16.7829,
+                                                              32.74091,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10201",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נוי נבות\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Final\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5618\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4102988549994265/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4102988549994265/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1e8IP5Rf0ZbYi2tQcO65ReOizTm1HrRYL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -17.14081,
+                                                              32.80939,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10201",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נוי נבות\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Funchal\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 28-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5628\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4103836369909483/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4103836369909483/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1tNoAO_M0CKlvIfovnN6r2tKULarNKY-V\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -16.91295,
+                                                              32.64692,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10203",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Annapurna Base Camp\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 694\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UIW03cVbzx_iSOBj1E7AalEfEf_HUENL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              83.84885,
+                                                              28.51483,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10204",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Annapurna Base Camp\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 695\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UIW03cVbzx_iSOBj1E7AalEfEf_HUENL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              83.84885,
+                                                              28.5151,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10205",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Annapurna Base Camp\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 696\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UIW03cVbzx_iSOBj1E7AalEfEf_HUENL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              83.84885,
+                                                              28.51537,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10206",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Annapurna Base Camp\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 697\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4106775692948884/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UIW03cVbzx_iSOBj1E7AalEfEf_HUENL\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              83.84885,
+                                                              28.51564,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10380",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אופיר נבון\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Val Morteratsch\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5811\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4117805071845946/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4117805071845946/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ziUocGhqNhfc0youPTPHpnvel4LnxTIU\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              9.94115,
+                                                              46.44662,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10403",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שרון אגייב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Cima Cadin\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-09-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5490\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4092983747661412/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4092983747661412/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1olZ_7i99QYUjX78jAXFBP3XUdwX8XIpp\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              12.28859,
+                                                              46.57809,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10431",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רוחמה בארי שכטר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Taroko Gorge\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5980\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4139766606316459/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4139766606316459/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1AHCLiM00hnvuP2xoLy-BSoaayZ_IKMOm\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              121.4901,
+                                                              24.19576,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10431",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רוחמה בארי שכטר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גשר האושאנג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6051\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4150251511934635/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4150251511934635/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17zGaw_X-uiMRpZU8vlyWXGGu7xPq3Us5\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              105.67023,
+                                                              25.66741,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10455",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ערן לוי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Lake Konigssee\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6077\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4154254988200954/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4154254988200954/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1zKBjsdk4hMiG_b8x0atrnYNt3gLCw_33\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              12.96996,
+                                                              47.56275,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#10455",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ערן לוי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e אוסטריה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6130\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4161292274163892/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4161292274163892/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1KrXRfrvphufD7WTxSCKveX0QrYqH2ZA9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              14.12182,
+                                                              47.3154,
                                                               0.0
                                                           ]
                                       }
