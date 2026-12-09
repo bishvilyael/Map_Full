@@ -117,7 +117,7 @@ function renderSearchResults(items) {
   searchResultsEl.innerHTML = '';
   items.forEach(item => {
     const row = document.createElement('div'); row.className = 'search-result-item';
-    row.innerHTML = extractSearchLines(item.name, item.descriptionText).map(line => `<div class="search-result-line">${escapeHtml(line)}</div>`).join('');
+    row.innerHTML = map17SearchLines(item).map(line => `<div class="search-result-line">${escapeHtml(line)}</div>`).join('');
     row.addEventListener('click', () => { showItemMarker(item, DEFAULT_ZOOM_ON_SEARCH); });
     searchResultsEl.appendChild(row);
   });
@@ -172,9 +172,20 @@ async function doSearch() {
   }
 
   let results;
-  if (exactSearch.checked) {
-    const pattern = new RegExp(`(^|[^A-Za-z0-9_])${escapeRegExp(qLower)}([^A-Za-z0-9_]|$)`, 'i');
-    results = searchableItems.filter(item => pattern.test(item.searchTextLower));
+  if (map17DateParts(qLower)) {
+    results = searchableItems.filter(item => map17DateMatches(qLower, map17ItemDate(item)));
+  } else if (exactSearch.checked) {
+    // A # prefix explicitly identifies a badge, not an ID or a date.
+    if (/^#-?\d+(?:\.\d+)?$/.test(qLower)) {
+      results = searchableItems.filter(item => String(item.name ?? '').trim().toLowerCase() === qLower);
+    } else {
+      const numeric = /^-?\d+(?:\.\d+)?$/.test(qLower);
+      // Preserve the existing text/ID/date search; reject partial decimal badges.
+      const pattern = numeric
+        ? new RegExp(`(^|[^A-Za-z0-9_.-])${escapeRegExp(qLower)}([^A-Za-z0-9_.]|$)`, 'i')
+        : new RegExp(`(^|[^A-Za-z0-9_])${escapeRegExp(qLower)}([^A-Za-z0-9_]|$)`, 'i');
+      results = searchableItems.filter(item => pattern.test(item.searchTextLower));
+    }
   } else {
     results = searchableItems.filter(item => item.searchTextLower.includes(qLower));
   }

@@ -29,26 +29,8 @@
                      {
                          "type":  "Feature",
                          "properties":  {
-                                            "Name":  "",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר ארדון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 22-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 490\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3951210341838754\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3951210341838754\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1SIbGvVo-qWhNo9VOyiDZVW494Wj9i0fE\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.953,
-                                                              30.64199,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
                                             "Name":  "#1",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יעל 1 #\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גיאה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 725\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3585374121755713/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3585374121755713/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1t2GD_5pce21YItjgDpUGJSJwF2E7oxdx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילי לייבושור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e גיאה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 725\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3585374121755713/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3585374121755713/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1t2GD_5pce21YItjgDpUGJSJwF2E7oxdx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -534,7 +516,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#125",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצאפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נבי מוסא\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3083\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3838594156433707\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3838594156433707\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ujax1Q3fL036GWzF7gghGpyfY-H-BRZM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נבי מוסא\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3083\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3838594156433707\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3838594156433707\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ujax1Q3fL036GWzF7gghGpyfY-H-BRZM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -552,7 +534,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#125",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצאפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3357\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3862984467328009/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3862984467328009/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XP234-6mCqkyA4HVj6fZ5CID0djhHbbV\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3357\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3862984467328009/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3862984467328009/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XP234-6mCqkyA4HVj6fZ5CID0djhHbbV\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -570,7 +552,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#125",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצאפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-08-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5234\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4057044267922027/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4057044267922027/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1LGvPZg6tJhR56ugFv12Y-Oqbv3aiQOIt\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יוסי מוצפי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוף הים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-08-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5234\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4057044267922027/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4057044267922027/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1LGvPZg6tJhR56ugFv12Y-Oqbv3aiQOIt\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -750,7 +732,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#184",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מעלה פלמ׳ח\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 468\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.secure.facebook.com/groups/beshvil.yael/posts/3938795523080236/\u0027\u003ehttps://www.secure.facebook.com/groups/beshvil.yael/posts/3938795523080236/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=183iNG8ams5089G9-uOPT_lRMnGZ4OLAo\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיכל פטרסון ברודי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מעלה פלמ׳ח\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 468\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.secure.facebook.com/groups/beshvil.yael/posts/3938795523080236/\u0027\u003ehttps://www.secure.facebook.com/groups/beshvil.yael/posts/3938795523080236/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=183iNG8ams5089G9-uOPT_lRMnGZ4OLAo\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -804,24 +786,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#185",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיכל פטרסון ברודי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל משמר\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 585\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/permalink/3596277877332004/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/permalink/3596277877332004/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gr2wYIi16Y2G6SlZa_8cVmmsH4i2l808\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.337321,
-                                                              31.388031,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#185",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיכל פטרסון ברודי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל הגולן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 267\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/permalink/3595810084045450/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/permalink/3595810084045450/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1f7_5ZBQieiNzLcsYs9KXPLBXVHJdx4Hw\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -832,6 +796,24 @@
                                           "coordinates":  [
                                                               35.7588982,
                                                               33.2886156,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#185",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיכל פטרסון ברודי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל משמר\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 585\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/permalink/3596277877332004/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/permalink/3596277877332004/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gr2wYIi16Y2G6SlZa_8cVmmsH4i2l808\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.337321,
+                                                              31.388031,
                                                               0.0
                                                           ]
                                       }
@@ -1038,7 +1020,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#185",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל גולחן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3921532618139860/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3921532618139860/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1bdKOxbemeXx7D2nLtqlQ66_Tj_hFuRzt\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיכל פטרסון ברודי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל גולחן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3921532618139860/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3921532618139860/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1bdKOxbemeXx7D2nLtqlQ66_Tj_hFuRzt\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -2082,7 +2064,25 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#270",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דוד ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הגנים הבהאים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 250\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1MtetPicq0jAVV-PxjOHZsQLPSoxujAaB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e בלהה ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ראש הנקרה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 249\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665319767094481/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665319767094481/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Kb6i66eNNcww08Hz-du_MbUYlWKcXq8m\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.1053439,
+                                                              33.0929527,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#270",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e בלהה ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הגנים הבהאים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 994\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1MtetPicq0jAVV-PxjOHZsQLPSoxujAaB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -2091,7 +2091,7 @@
                                           "type":  "Point",
                                           "coordinates":  [
                                                               34.9852139,
-                                                              32.8117197,
+                                                              32.8114497,
                                                               0.0
                                                           ]
                                       }
@@ -2208,7 +2208,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#271",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דוד ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הגנים הבהאים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 994\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1MtetPicq0jAVV-PxjOHZsQLPSoxujAaB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דוד ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הגנים הבהאים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 250\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665317520428039/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1MtetPicq0jAVV-PxjOHZsQLPSoxujAaB\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -2217,7 +2217,7 @@
                                           "type":  "Point",
                                           "coordinates":  [
                                                               34.9852139,
-                                                              32.8114497,
+                                                              32.8117197,
                                                               0.0
                                                           ]
                                       }
@@ -2236,24 +2236,6 @@
                                           "coordinates":  [
                                                               35.1053439,
                                                               33.0926827,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#271",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דוד ווינשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ראש הנקרה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 11-06-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 249\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3665319767094481/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3665319767094481/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Kb6i66eNNcww08Hz-du_MbUYlWKcXq8m\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.1053439,
-                                                              33.0929527,
                                                               0.0
                                                           ]
                                       }
@@ -2478,7 +2460,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#281",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון שחורת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 289\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3626029421023516/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3626029421023516/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1CdQauWf2WJFwLOMQir6SVy5VQJKTt3Wf\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ליאן רזניק פירקה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון שחורת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 289\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3626029421023516/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3626029421023516/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1CdQauWf2WJFwLOMQir6SVy5VQJKTt3Wf\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -2496,7 +2478,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#281",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עינות צוקים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 166\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3775917169368073\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3775917169368073\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1QCy5_Mu4byegq11YdEh1ExL0QgzKHbwY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ליאן רזניק פירקה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עינות צוקים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 166\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3775917169368073\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3775917169368073\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1QCy5_Mu4byegq11YdEh1ExL0QgzKHbwY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -4764,6 +4746,24 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#399",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילי גילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e המכתש הגדול\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 417\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3797161783910278/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3797161783910278/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1nJ_KWeHGUr6xhCq_uIFLnrz7qfSYkSqw\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.98373,
+                                                              30.93726,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#399",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילי גילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e כיכר רבין\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2591\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3797426393883817\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3797426393883817\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13FFtf3uDB8R4LP2-Qu0jrvfEhuquQpg9\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -4792,6 +4792,42 @@
                                           "coordinates":  [
                                                               34.87073,
                                                               32.18091,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#399",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילי גילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מדבר יהודה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 06-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 308\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3828554654104324/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3828554654104324/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1NdBsSQLNH_IumwrKJO7niHFZg7evnaWk\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.34952,
+                                                              31.64803,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#399",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילי גילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל קינה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-01-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 324\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3858055967820859\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3858055967820859\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=170s3qBACFlADVpBSAXNnOBKc8g-aIOy_\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.17748,
+                                                              31.1916,
                                                               0.0
                                                           ]
                                       }
@@ -4836,7 +4872,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#403",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e לילך סספורטס טיבסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 03-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 38\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3740014762958314/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3740014762958314/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1a5-rXQHgGKuau1HOKNuVI07fjWKn7ZUY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e לילך סספורטס טינסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 03-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 38\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3740014762958314/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3740014762958314/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1a5-rXQHgGKuau1HOKNuVI07fjWKn7ZUY\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -4918,6 +4954,42 @@
                                           "coordinates":  [
                                                               35.363052,
                                                               31.31088,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#425",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רעות ברונר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 12\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UgtJZmAJwUNd-_LhNS3K7fRHW1rUuX5u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.52172,
+                                                              32.872,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#425",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רעות ברונר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל צלמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 412\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3783622978597492/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3783622978597492/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XvBr54jl2cWnpH6Y7Bj3rcDsLN0qnUiD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.37219,
+                                                              32.90639,
                                                               0.0
                                                           ]
                                       }
@@ -6096,24 +6168,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#514",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית גולן בן זאב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל כזיב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 60\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13_ogSK7TkLQnFKttt4-T3-x4wQe8bW9G\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.10288,
-                                                              33.04422,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#514",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית גולן בן זאב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל כזיב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 24\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13SMlFPSX_A2HJdEomiFNMWuVocdJkuxf\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -6142,6 +6196,24 @@
                                           "coordinates":  [
                                                               35.27199,
                                                               33.03077,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#514",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית גולן בן זאב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל כזיב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 60\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3626821200944338/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=13_ogSK7TkLQnFKttt4-T3-x4wQe8bW9G\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.10288,
+                                                              33.04422,
                                                               0.0
                                                           ]
                                       }
@@ -6294,24 +6366,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#521",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נילי כהן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קאסר אל יהוד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 283\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1KvNgJg7xDqevb2PGsA_FM8eUkkhxpXbd\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.5461,
-                                                              31.83709,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#521",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נילי כהן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בקעת הירדן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 189\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1KkUVfh4sE9ftOTfQKqFu9ekyGWrQY-FH\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -6322,6 +6376,24 @@
                                           "coordinates":  [
                                                               35.52719,
                                                               32.31081,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#521",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נילי כהן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קאסר אל יהוד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 283\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3618128885146903/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1KvNgJg7xDqevb2PGsA_FM8eUkkhxpXbd\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.5461,
+                                                              31.83709,
                                                               0.0
                                                           ]
                                       }
@@ -7492,42 +7564,6 @@
                                           "coordinates":  [
                                                               34.94131,
                                                               30.64153,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#695",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מטולה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 04-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 89\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3633908566902268/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3633908566902268/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=16Y0ztvJOFemMaMD_cnrBhPpO-pCWFPkA\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.578235,
-                                                              33.277232,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#695",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e תחנת הרכבת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2725\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3809020026057787/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3809020026057787/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1tTCzTaZkNLZ1g6ILdhnX_4043OlVseEQ\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.79305,
-                                                              32.07378,
                                                               0.0
                                                           ]
                                       }
@@ -9066,6 +9102,42 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#965",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e תרצה אקרמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מטולה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 04-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 89\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3633908566902268/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3633908566902268/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=16Y0ztvJOFemMaMD_cnrBhPpO-pCWFPkA\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.578235,
+                                                              33.277232,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#965",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e תרצה אקרמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e תחנת הרכבת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2725\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3809020026057787/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3809020026057787/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1tTCzTaZkNLZ1g6ILdhnX_4043OlVseEQ\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.79305,
+                                                              32.07378,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#965",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e תרצה אקרמן\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-05-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 4397\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3966956283597493\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3966956283597493\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1p6ipZrTQDhFPriY86CxElcCiy9NMHgBy\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -9130,96 +9202,6 @@
                                           "coordinates":  [
                                                               34.98056,
                                                               32.83207,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1263",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e תמר מטקביץ\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בית העלמין\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 28-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5948\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4135542840072169/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4135542840072169/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Wk_kr3pGlwds1aB4wwJeMGVGypkizeyC\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.61725,
-                                                              31.6278,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1270",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 470\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XFONAx8r3P2RGJ2Aahr5dnNvXuUZaKmx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.12221,
-                                                              33.08123,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1270",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מערת הקולונל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 737\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yf48mt9z3y9go9HZIkq9GOw-F8gBGU3q\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.3827778,
-                                                              31.0922222,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1270",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון עדה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3134\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1O5lAoZe3lsrpA-dmn4Ws3pBfWf3i5w55\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.9103,
-                                                              30.33808,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1270",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שן רמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3553\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3877590692534053\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3877590692534053\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VuYbX0oWX0ftnEN4OvX215fy2WnlR-RM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.85415,
-                                                              30.57029,
                                                               0.0
                                                           ]
                                       }
@@ -9318,7 +9300,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#990",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר עצמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5936\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4133853023574484/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4133853023574484/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yS-MAd0moQsWKxyQkoAHgkR3mRZWM-66\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אורי מלכא\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר עצמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 26-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5936\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4133853023574484/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4133853023574484/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yS-MAd0moQsWKxyQkoAHgkR3mRZWM-66\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -9534,24 +9516,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1088",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e משה קמנסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל מסור\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 526\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3643352369291221/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3643352369291221/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XWX-ZybCMBWIiVRyv-4r2QvEG64TuoXa\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.10829,
-                                                              30.73645,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1088",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e משה קמנסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל מסור\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 16\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3643450175948107/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3643450175948107/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1WeT3nGhS4cR2eCUCRI_AOJmH7DlyvcAD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -9562,6 +9526,24 @@
                                           "coordinates":  [
                                                               35.10968,
                                                               30.74339,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1088",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e משה קמנסקי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל מסור\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 526\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3643352369291221/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3643352369291221/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XWX-ZybCMBWIiVRyv-4r2QvEG64TuoXa\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.10829,
+                                                              30.73645,
                                                               0.0
                                                           ]
                                       }
@@ -10632,24 +10614,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1160",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חירבת רימון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 425\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3821119361514520/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3821119361514520/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Ndn6QC-PJQv2cwViwXNReHn_3UUwae4-\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.86497,
-                                                              31.37168,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1160",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חושניה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 04-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2951\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3826577087635414/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3826577087635414/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1NErGLOn6eEmWD44mCqnafTLiFV-olPma\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -10919,8 +10883,8 @@
                      {
                          "type":  "Feature",
                          "properties":  {
-                                            "Name":  "#1160",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e באר אורה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 762\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4161604897465963/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4161604897465963/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1xGfAMu0ubIz87K26LZWNHGL4CdeeGtt7\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "Name":  "#1161",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חירבת רימון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 425\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3821119361514520/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3821119361514520/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Ndn6QC-PJQv2cwViwXNReHn_3UUwae4-\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -10928,26 +10892,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              34.98086,
-                                                              29.70208,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1160",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל שחורת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 763\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4162816027344850/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4162816027344850/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1NMokWwewmBL3_CP-0q0gVDm890pTiWkn\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.92495,
-                                                              29.62554,
+                                                              34.86497,
+                                                              31.37168,
                                                               0.0
                                                           ]
                                       }
@@ -10956,7 +10902,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל צלמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 130\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3829191394040650/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3829191394040650/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1I6hF6tdn-e_CKP9iiKIodJGLnRnkVj0C\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל צלמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 07-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 130\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3829191394040650/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3829191394040650/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1I6hF6tdn-e_CKP9iiKIodJGLnRnkVj0C\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -10974,7 +10920,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל אלי כהן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 83\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3884778525148603/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3884778525148603/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1co4pwNyPgOREQElAbn0pRn_-cDe7GHGM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל אלי כהן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 83\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3884778525148603/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3884778525148603/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1co4pwNyPgOREQElAbn0pRn_-cDe7GHGM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -10992,7 +10938,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e תל שוכה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 14-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 365\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3889937761299346/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3889937761299346/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1InpVw0CkkVufjeq7-xhDiARLZuSbwEfM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e תל שוכה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 14-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 365\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3889937761299346/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3889937761299346/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1InpVw0CkkVufjeq7-xhDiARLZuSbwEfM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -11010,7 +10956,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל אוג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 05-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 470\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.secure.facebook.com/groups/beshvil.yael/posts/3936139673345821/\u0027\u003ehttps://www.secure.facebook.com/groups/beshvil.yael/posts/3936139673345821/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1kYit2PrJlI3MDBsyC6GSbqFy_m-IV7-n\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל אוג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 05-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 470\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.secure.facebook.com/groups/beshvil.yael/posts/3936139673345821/\u0027\u003ehttps://www.secure.facebook.com/groups/beshvil.yael/posts/3936139673345821/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1kYit2PrJlI3MDBsyC6GSbqFy_m-IV7-n\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -11028,7 +10974,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בריכת הקצינים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-06-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 544\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4006061076353680\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4006061076353680\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1F4mob_ocAym6zjoZKY1kTh2uRTSKFbk1\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בריכת הקצינים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-06-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 544\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4006061076353680\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4006061076353680\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1F4mob_ocAym6zjoZKY1kTh2uRTSKFbk1\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -11046,7 +10992,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1161",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e טיילת הנציב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 712\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4119702788322841/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4119702788322841/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1r7kiW-MevkqOwVL9NNqXB_Lr6DM68bkv\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e טיילת הנציב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 712\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4119702788322841/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4119702788322841/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1r7kiW-MevkqOwVL9NNqXB_Lr6DM68bkv\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -11056,6 +11002,60 @@
                                           "coordinates":  [
                                                               35.231,
                                                               31.75514,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1161",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער אשתאול\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 02-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 761\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4141275459498907/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4141275459498907/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1S7UAkfWraQq46feHfAdZqmCNN5bX9yXR\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.98516,
+                                                              31.79979,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1161",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e באר אורה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 762\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4161604897465963/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4161604897465963/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1xGfAMu0ubIz87K26LZWNHGL4CdeeGtt7\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.98086,
+                                                              29.70208,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1161",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מאיר קפויה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל שחורת\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 763\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4162816027344850/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4162816027344850/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1NMokWwewmBL3_CP-0q0gVDm890pTiWkn\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.92495,
+                                                              29.62554,
                                                               0.0
                                                           ]
                                       }
@@ -11776,6 +11776,24 @@
                                           "coordinates":  [
                                                               35.36989,
                                                               32.9066,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1242",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית פרבר רוטברג\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e  בנחל נקרות\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 15-11-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2742\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3810466272579829/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3810466272579829/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1tCJjnAErnHRT5t4IBTOec3JKD9XNe8Mz\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.94632,
+                                                              30.5978,
                                                               0.0
                                                           ]
                                       }
@@ -13314,24 +13332,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1242",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית פרבר רוטברג\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חולון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5946\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4134942353465551/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4134942353465551/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ulajowx9F-AmOlsdJjGYC93nnJ5rclKT\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.77338,
-                                                              31.99826,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1242",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית פרבר רוטברג\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e העיר העתיקה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5937\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4134196023540184/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4134196023540184/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17em4PdODVUu8A9rNyLlGjzyPLVSyDn6U\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -13342,6 +13342,24 @@
                                           "coordinates":  [
                                                               35.23116,
                                                               31.77952,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1242",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רווית פרבר רוטברג\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חולון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5946\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4134942353465551/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4134942353465551/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1ulajowx9F-AmOlsdJjGYC93nnJ5rclKT\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.77338,
+                                                              31.99826,
                                                               0.0
                                                           ]
                                       }
@@ -13871,6 +13889,96 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#1263",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e תמר מטקביץ\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בית העלמין\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 28-10-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 5948\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4135542840072169/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4135542840072169/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1Wk_kr3pGlwds1aB4wwJeMGVGypkizeyC\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.61725,
+                                                              31.6278,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1270",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 470\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XFONAx8r3P2RGJ2Aahr5dnNvXuUZaKmx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.12221,
+                                                              33.08123,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1270",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מערת הקולונל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 737\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yf48mt9z3y9go9HZIkq9GOw-F8gBGU3q\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.3827778,
+                                                              31.0922222,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1270",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון עדה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3134\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1O5lAoZe3lsrpA-dmn4Ws3pBfWf3i5w55\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.9103,
+                                                              30.33808,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1270",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שן רמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3553\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3877590692534053\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3877590692534053\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1VuYbX0oWX0ftnEN4OvX215fy2WnlR-RM\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.85415,
+                                                              30.57029,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#1270",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e סהר הימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e עמק המעיינות\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-11-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6133\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4161880057438447/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4161880057438447/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=18GdJpWnkBvIwVO-sT73SAB1DPuDZUdMH\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -13890,7 +13998,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1271",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 7\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XFONAx8r3P2RGJ2Aahr5dnNvXuUZaKmx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שחר היימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 08-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 7\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3608667112759747/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XFONAx8r3P2RGJ2Aahr5dnNvXuUZaKmx\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -13908,7 +14016,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1271",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מערת הקולונל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 8\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yf48mt9z3y9go9HZIkq9GOw-F8gBGU3q\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שחר היימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מערת הקולונל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 8\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3649094078717050/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yf48mt9z3y9go9HZIkq9GOw-F8gBGU3q\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -13926,7 +14034,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1271",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e  Xהימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון עדה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 123\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1O5lAoZe3lsrpA-dmn4Ws3pBfWf3i5w55\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שחר היימן הלטאי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קניון עדה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 21-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 123\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3841345472825242\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1O5lAoZe3lsrpA-dmn4Ws3pBfWf3i5w55\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -15168,7 +15276,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1403",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל פרס\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 317\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3839707712989018\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3839707712989018\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UbGdqW8wcjeBXmvsjUpRGCovzsaIoGr8\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אורי ברזילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל פרס\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 19-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 317\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3839707712989018\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3839707712989018\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UbGdqW8wcjeBXmvsjUpRGCovzsaIoGr8\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -15186,7 +15294,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1403",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל רחף תחתון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 480\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3939811286311993\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3939811286311993\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gL9Ipv0mYwLK_bUVsnoYdAJevFR3hx_s\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אורי ברזילי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל רחף תחתון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-04-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 480\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3939811286311993\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3939811286311993\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gL9Ipv0mYwLK_bUVsnoYdAJevFR3hx_s\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -15581,6 +15689,24 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#1491.1",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מעיין בהרב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e חוד עקב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-12-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3156\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3844001559226300\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3844001559226300\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1opbWujgHvTZ-VkV_sgPSFgz5AGsTR2zG\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.83266,
+                                                              30.83679,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#1493",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דולב קרני\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר מירון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 15-04-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 340\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3616012632025195/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3616012632025195/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1PG34saiusrvFoOucrdViRj4OWkFh90yn\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -15600,25 +15726,7 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1493",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דולב קרני\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 425\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UgtJZmAJwUNd-_LhNS3K7fRHW1rUuX5u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.52172,
-                                                              32.87173,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1493",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 13\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UWYgGOMkual4gcDmHcwWZhbPAGjjqeWP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דולב קרני\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 13\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UWYgGOMkual4gcDmHcwWZhbPAGjjqeWP\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
                                             "visibility":  -1
@@ -15646,6 +15754,24 @@
                                           "coordinates":  [
                                                               35.5217253,
                                                               32.8720045,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1493",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e דולב קרני\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 425\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UgtJZmAJwUNd-_LhNS3K7fRHW1rUuX5u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.52172,
+                                                              32.87173,
                                                               0.0
                                                           ]
                                       }
@@ -15905,42 +16031,6 @@
                      {
                          "type":  "Feature",
                          "properties":  {
-                                            "Name":  "#1496",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רעות ברונר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e ים לים\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 12\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3640476382912153/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1UgtJZmAJwUNd-_LhNS3K7fRHW1rUuX5u\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.52172,
-                                                              32.872,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1496",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רעות ברונר\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל צלמון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 412\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3783622978597492/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3783622978597492/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1XvBr54jl2cWnpH6Y7Bj3rcDsLN0qnUiD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.37219,
-                                                              32.90639,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
                                             "Name":  "#1497",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יואל גאל-דור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל הגולן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 27-03-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 557\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/permalink/3595810084045450/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/permalink/3595810084045450/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1f7_5ZBQieiNzLcsYs9KXPLBXVHJdx4Hw\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -16086,24 +16176,6 @@
                          "type":  "Feature",
                          "properties":  {
                                             "Name":  "#1497",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יואל גאל-דור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר הנגב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 205\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1FxaCNGUr6RgXZYVOn0DmCJA0ENmSUL-F\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              34.639167,
-                                                              30.502778,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
-                                            "Name":  "#1497",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יואל גאל-דור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר הנגב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 30\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1FuGy3en-ioZt2MM9nhQoMsCzYE4POnaD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
                                             "extrude":  0,
@@ -16114,6 +16186,24 @@
                                           "coordinates":  [
                                                               34.64066,
                                                               30.50362,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#1497",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e יואל גאל-דור\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e הר הנגב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 09-05-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 205\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u0027\u003ehttps://www.facebook.com/groups/3235176716775457/posts/3637897269836731/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1FxaCNGUr6RgXZYVOn0DmCJA0ENmSUL-F\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              34.639167,
+                                                              30.502778,
                                                               0.0
                                                           ]
                                       }
