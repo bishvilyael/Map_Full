@@ -947,24 +947,6 @@
                      {
                          "type":  "Feature",
                          "properties":  {
-                                            "Name":  "#-207",
-                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e ויקטוריה אולשקו קלימוב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e \u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 15-02-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3727\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3891240594502396/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3891240594502396/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1RaWa__XpXGO_YEm1nnFQXokGvCvMcxUd\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
-                                            "tessellate":  -1,
-                                            "extrude":  0,
-                                            "visibility":  -1
-                                        },
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              35.30013,
-                                                              31.26673,
-                                                              0.0
-                                                          ]
-                                      }
-                     },
-                     {
-                         "type":  "Feature",
-                         "properties":  {
                                             "Name":  "#-210",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e עמית אופק\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e באר מלחן\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-03-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 3947\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3914740295485759\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3914740295485759\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1gISavprZmRW5lqYOj_dQT3zGXIoJ_8mo\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -1174,6 +1156,24 @@
                                           "coordinates":  [
                                                               34.81481,
                                                               32.21607,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#-248",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e שרון הנדלמן גוטליב\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e נחל צבעון\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 01-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6231\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4177876179172168/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4177876179172168/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1A9HhsHe1Zvnj2US3TGmm3hawcMKMMQOO\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.4123,
+                                                              33.02881,
                                                               0.0
                                                           ]
                                       }
