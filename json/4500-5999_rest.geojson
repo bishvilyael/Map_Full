@@ -2657,6 +2657,24 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#5148",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אסנת לוי\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מפלי קלידוניה\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 10-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6285\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4189293308030455/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4189293308030455/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1EF6IVCpllDsHdsKOIQPe9HcMbytsiprl\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              32.86822,
+                                                              34.89604,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#5151",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e רעות שטיינברג\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e מדריד\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 17-10-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 2418\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3782816125344844/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3782816125344844/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1f2RLh5aOk4bvb1dFsbNAXyzgu1ht_3QD\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -3406,6 +3424,60 @@
                                           "coordinates":  [
                                                               106.26906,
                                                               15.53095,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#5369",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילה רון סעדה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Wat Phnom Sampov\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 18-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6367\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4198522300440889/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4198522300440889/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1DGtEWsWMY6rCRgUt6H90Xv6aZVjoau2a\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              103.10059,
+                                                              13.02839,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#5369",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילה רון סעדה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Sihanoukville\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 20-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6397\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4200767186883067/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4200767186883067/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1-q79haXu4ANYgTcvyeT3ij-TyPUQty6t\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              103.50535,
+                                                              10.64713,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#5369",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e גילה רון סעדה\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e קו רונג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 23-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6423\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4204297429863376/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4204297429863376/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1wwUJlX_OG4gyOvZ2zEgCByMaVUUFYJEG\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              103.21318,
+                                                              10.7365,
                                                               0.0
                                                           ]
                                       }
