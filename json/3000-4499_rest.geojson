@@ -3179,6 +3179,24 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#3352",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e עדי אבירם קשת\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e פראג\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 16-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6344\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4196169127342873/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4196169127342873/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1w7GruCI_Blor4xjyFVrnzqDbDmI9yRSy\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              14.4228,
+                                                              50.08579,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#3354",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אוהד אבירם\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e Bakewell\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 24-09-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 177\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3759645820995208\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3759645820995208\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=17DI0Ks6araGKbi3KKahZNjiHo-cBDrVy\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -5800,6 +5818,24 @@
                                           "coordinates":  [
                                                               24.96678,
                                                               45.94399,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#3575",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e מיטל שומרון\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e בוורוצלב\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 12-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6312\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4191777131115406/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4191777131115406/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1O1HHO-uCVwCXod0uk23cHwpQiXWkhnS4\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              17.04546,
+                                                              51.13428,
                                                               0.0
                                                           ]
                                       }

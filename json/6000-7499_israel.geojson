@@ -4097,6 +4097,24 @@
                      {
                          "type":  "Feature",
                          "properties":  {
+                                            "Name":  "#6541",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e נאווה סגל-ליכטנשטיין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל ישראל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 786\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4192502934376159/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4192502934376159/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1qozrB6-ZLFwYLLMY0mVAEQter8RvFgXA\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.23857,
+                                                              31.24383,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
                                             "Name":  "#6544",
                                             "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אילן וקנין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e יער מגידו\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 02-08-2025\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 1365\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/3710204005939390/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/3710204005939390/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1yoSg0UtDVKpXoIRvhO7nbCc1UUwneBlI\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
                                             "tessellate":  -1,
@@ -4756,6 +4774,24 @@
                                           "coordinates":  [
                                                               34.8013,
                                                               30.89058,
+                                                              0.0
+                                                          ]
+                                      }
+                     },
+                     {
+                         "type":  "Feature",
+                         "properties":  {
+                                            "Name":  "#6544",
+                                            "description":  "\u003cdiv dir=\u0027rtl\u0027 style=\u0027font-family:Arial;\u0027\u003e\u003cb\u003eשם:\u003c/b\u003e אילן וקנין\u003cbr/\u003e\u003cb\u003eאתר:\u003c/b\u003e שביל ישראל\u003cbr/\u003e\u003cb\u003eתאריך:\u003c/b\u003e 13-12-2026\u003cbr/\u003e\u003cb\u003eID:\u003c/b\u003e 6320\u003cbr/\u003e\u003cb\u003eFB:\u003c/b\u003e \u003ca href=\u0027https://www.facebook.com/groups/beshvil.yael/posts/4192502934376159/\u0027\u003ehttps://www.facebook.com/groups/beshvil.yael/posts/4192502934376159/\u003c/a\u003e\u003cbr/\u003e\u003cbr/\u003e\u003cimg src=\u0027https://drive.google.com/uc?export=view\u0026amp;id=1qozrB6-ZLFwYLLMY0mVAEQter8RvFgXA\u0027 width=\u0027450\u0027/\u003e\u003cbr/\u003e\u003c/div\u003e",
+                                            "tessellate":  -1,
+                                            "extrude":  0,
+                                            "visibility":  -1
+                                        },
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              35.23857,
+                                                              31.24356,
                                                               0.0
                                                           ]
                                       }
